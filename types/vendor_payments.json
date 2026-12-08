@@ -1,0 +1,23 @@
+{
+  "id": "vendor_payments",
+  "title": "Vendor payments",
+  "key": "invoice_number",
+  "labels": [
+    {"name": "vendor_name", "meaning": "Supplier name as it should appear in the analysis table.", "required": true, "kind": "text"},
+    {"name": "invoice_number", "meaning": "Invoice identifier. Blank and repeated values are quarantined.", "required": true, "kind": "text"},
+    {"name": "invoice_date", "meaning": "Invoice date. Written as YYYY-MM-DD. Day comes first in slash dates.", "required": true, "kind": "date"},
+    {"name": "amount", "meaning": "Invoice amount. Currency symbols and thousands separators are removed.", "required": true, "kind": "amount"},
+    {"name": "currency", "meaning": "Currency code, trimmed.", "required": true, "kind": "text"},
+    {"name": "payment_date", "meaning": "Date paid, if the extract has one.", "required": false, "kind": "date"},
+    {
+      "name": "status",
+      "meaning": "Open, paid, or void.",
+      "required": false,
+      "kind": "category",
+      "aliases": {"open": "Open", "paid": "Paid", "void": "Void", "cancelled": "Void", "canceled": "Void"}
+    }
+  ],
+  "checks": [
+    {"rule": "date_order", "earlier": "invoice_date", "later": "payment_date"}
+  ]
+}

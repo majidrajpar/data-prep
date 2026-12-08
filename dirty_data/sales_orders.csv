@@ -1,0 +1,9 @@
+Order Ref,Ordered,Product Name,Qty,Unit Price,Sales Region,Order Status,Channel
+SO-1,15/03/2026, Widget ,"1,000.00",€ 2.50,u.a.e.,shipped,web
+SO-1,2026-03-02,Widget,2,2.50,UK,shipped,web
+,2026-03-03,Bolt,4,1,ksa,open,counter
+SO-4,32/13/2026,Cable,1,8,saudi,open,counter
+SO-7,02/03/2026,Cable,1,8,UAE,open,counter
+SO-8,2026-04-01,Cable,"1,000",8,UAE,open,counter
+SO-5,2026-03-06,Gasket,ten,3,UAE,canceled,web
+SO-6,15-Mar-2026,Pump,(5),$ 40, uk ,,phone

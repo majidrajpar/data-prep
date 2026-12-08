@@ -1,0 +1,20 @@
+{
+  "id": "sales_orders",
+  "title": "Sales orders",
+  "key": "order_id",
+  "labels": [
+    {"name": "order_id", "meaning": "Order identifier. Blank and repeated values are quarantined.", "required": true, "kind": "text"},
+    {"name": "order_date", "meaning": "Order date. Written as YYYY-MM-DD. Day comes first in slash dates.", "required": true, "kind": "date"},
+    {"name": "product", "meaning": "Product name, trimmed.", "required": true, "kind": "text"},
+    {"name": "quantity", "meaning": "Units ordered. Thousands separators are removed.", "required": true, "kind": "amount"},
+    {"name": "unit_price", "meaning": "Price per unit. Currency symbols are removed.", "required": true, "kind": "amount"},
+    {"name": "region", "meaning": "Sales region.", "required": true, "kind": "category", "aliases": {"uae": "UAE", "u.a.e.": "UAE", "ksa": "KSA", "saudi": "KSA", "uk": "UK"}},
+    {
+      "name": "status",
+      "meaning": "Open, shipped, or cancelled.",
+      "required": false,
+      "kind": "category",
+      "aliases": {"open": "Open", "shipped": "Shipped", "cancelled": "Cancelled", "canceled": "Cancelled"}
+    }
+  ]
+}

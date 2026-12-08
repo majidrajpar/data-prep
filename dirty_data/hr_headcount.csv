@@ -1,0 +1,8 @@
+Employee No,Employee,Dept,Hire,Employment Status,Termination,Cost Center
+E1, Amina Noor ,Fin,2024-11-01,A,,CC-100
+E2,Ravi Shah,Human Resources,13.12.2024,Terminated,15/01/2026,CC-200
+E2,Ravi Shah,HR,2024-12-01,Inactive,2026-01-15,CC-200
+,No Id,IT,2025-01-01,Active,,CC-400
+E5,Lina Haddad,sales,not-a-date,active,,CC-300
+E6,Omar Farouk,Finance,2023/06/01,inactive,,CC-100
+E7,Sara Quinn,  IT ,01-07-2022,ACTIVE,soon,CC-400

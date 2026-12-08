@@ -1,0 +1,18 @@
+Supplier,Invoice #,Invoice Date,Amount,Curr,Payment Date,Invoice Status,Legacy Batch
+  Acme LLC ,INV-100,15/01/2026,"$1,200.50", aed ,,PAID,B-1
+Northwind,INV-101,2026-02-01,100,USD,2026-02-05,open,B-1
+Blank Key Co,,2026-01-03,50,USD,,open,B-2
+Blank Key Co,   ,2026-01-04,60,USD,,open,B-2
+Dup Co,INV-104,2026-02-01,10,USD,,void,B-3
+Dup Co,INV-104,2026-02-02,11,USD,,void,B-3
+Bad Date Co,INV-106,not-a-date,10,USD,,open,B-4
+Credit Co,INV-107,13.03.2026,(100),EUR,,paid,B-4
+Cancelled Co,INV-108,2026/03/04,€ 75.00,EUR,15/03/2026,cancelled,B-5
+Bad Amount Co,INV-109,2026-03-05,n/a,USD,,open,B-5
+Gulf Spares,INV-110,13-03-2026,"2,500.00",AED,,OPEN,
+Ambiguous Co,INV-111,02/03/2026,"1,200",AED,,open,B-6
+Gulf Spares,inv-110,2026-03-02,10,AED,,open,B-6
+NULL,INV-112,2026-04-01 09:30,"1.200,50",EUR,N/A,#N/A,B-6
+Science Co,INV-113,15/01/2026,1e3,USD,,None,B-7
+Serial Co,INV-114,45321,1 200 AED,AED,,open,B-7
+Amina  Noor,INV-115,15-Mar-2026,1200-,AED,,paid,B-8

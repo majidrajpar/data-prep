@@ -1,0 +1,28 @@
+{
+  "id": "hr_headcount",
+  "title": "HR headcount",
+  "key": "employee_id",
+  "labels": [
+    {"name": "employee_id", "meaning": "Employee identifier. Blank and repeated values are quarantined.", "required": true, "kind": "text"},
+    {"name": "full_name", "meaning": "Employee name. A second row with the same name, ignoring case and punctuation, is quarantined.", "required": true, "kind": "text", "unique_name": true},
+    {
+      "name": "department",
+      "meaning": "Department name.",
+      "required": true,
+      "kind": "category",
+      "aliases": {"fin": "Finance", "finance": "Finance", "hr": "HR", "human resources": "HR", "it": "IT", "sales": "Sales"}
+    },
+    {"name": "hire_date", "meaning": "Hire date. Written as YYYY-MM-DD. Day comes first in slash dates.", "required": true, "kind": "date"},
+    {
+      "name": "status",
+      "meaning": "Active or inactive.",
+      "required": true,
+      "kind": "category",
+      "aliases": {"active": "Active", "a": "Active", "inactive": "Inactive", "terminated": "Inactive"}
+    },
+    {"name": "termination_date", "meaning": "Leave date, when the extract has one.", "required": false, "kind": "date"}
+  ],
+  "checks": [
+    {"rule": "date_order", "earlier": "hire_date", "later": "termination_date"}
+  ]
+}
